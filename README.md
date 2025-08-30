@@ -46,7 +46,7 @@ This repository hosts the source code for TOMATO, a dynamic food ordering websit
 * [Node.js](https://nodejs.org/en)
 * [Express.js](https://expressjs.com/)
 * [Mongodb](https://www.mongodb.com/)
-* [Stripe](https://stripe.com/)
+* [RazorPay](https://razorpay.com/)
 * [JWT-Authentication](https://jwt.io/introduction)
 * [Multer](https://www.npmjs.com/package/multer)
 
