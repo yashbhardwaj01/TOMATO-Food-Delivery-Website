@@ -50,9 +50,6 @@ This repository hosts the source code for TOMATO, a dynamic food ordering websit
 * [JWT-Authentication](https://jwt.io/introduction)
 * [Multer](https://www.npmjs.com/package/multer)
 
-## Deployment
-
-The application is deployed on Render.
 
 ## Feedback
 
